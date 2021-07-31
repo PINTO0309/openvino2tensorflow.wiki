@@ -1,4 +1,5 @@
 ```bash
+cd ~
 APPVER=v1.15.3
 PACK=${PWD}/packages/openvino2tensorflow
 cd git/openvino2tensorflow
