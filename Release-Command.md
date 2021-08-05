@@ -7,7 +7,9 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Fixed a type conversion bug in **`NonZero`** and **`NonMaxSuppression`**.' \
+'- Added **`NormalizeL2`**
+- README updated (6-7. Replace weights or constant values in Const OP)
+- Fixes #56' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
