@@ -7,7 +7,7 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`--use_experimental_new_quantizer`** option
+'- Added **`--use_experimental_new_quantizer`** option (Default: False)
 - Change EdgeTPU compiler option from **`-sa`** to **`-sad`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
