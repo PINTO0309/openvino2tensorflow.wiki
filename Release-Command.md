@@ -1,14 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.16.1
+APPVER=v1.17.0
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`--use_experimental_new_quantizer`** option (Default: False)
-- Change EdgeTPU compiler option from **`-sa`** to **`-sad`**' \
+'- Add **`Transpose`** or **`Reshape`** just before the operation specified by layer_id
+- Upgraded the JSON format version of weight_replacement_config to version 2.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
