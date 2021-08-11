@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.17.0
+APPVER=v1.17.1
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Add **`Transpose`** or **`Reshape`** just before the operation specified by layer_id
-- Upgraded the JSON format version of weight_replacement_config to version 2.' \
+'- PReLU bug fixes' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
