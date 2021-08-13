@@ -8,7 +8,7 @@ gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
 '- Bug fixes **`ReduceL2`**
-- Added **`HSigmoid`**' \
+- Fixed #62' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
