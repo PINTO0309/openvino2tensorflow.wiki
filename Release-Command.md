@@ -1,15 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.17.8
+APPVER=v1.17.9
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- **`PReLU`** bug fixes
-- **`ReduceL2`** bug fixes
-- ir_weight_extractor updated' \
+'- **`ReduceL2`** bug fixes part.2' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
