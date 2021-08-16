@@ -8,7 +8,8 @@ gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
 '- **`PReLU`** bug fixes
-- **`ReduceL2`** bug fixes' \
+- **`ReduceL2`** bug fixes
+- ir_weight_extractor updated' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
