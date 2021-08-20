@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.18.0
+APPVER=v1.18.1
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Layer structure print added' \
+'- Layer structure print added (Split, VariadicSplit, TopK, NonMaxSuppression)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
