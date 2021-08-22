@@ -15,7 +15,7 @@ modnet.eval()
 dummy_input = Variable(torch.randn(1, 3, 512, 512))
 torch.onnx.export(modnet, dummy_input, 'modnet_512x672_float32.onnx', export_params=True)
 ```
-```
+```python
 net = GCANet(in_c=4, out_c=3, only_residual=True).to(device)
 # net = FFANet(3, 19)
 # net = MSBDNNet()
