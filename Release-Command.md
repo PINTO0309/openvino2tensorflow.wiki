@@ -1,15 +1,16 @@
 ```bash
 cd ~
-APPVER=v1.18.3
+APPVER=v1.19.0
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support **`ScatterElementsUpdate`**
-- Support **`ROIAlign`**
-- Support for extrapolation of **`Cast`** operations' \
+'- Add **`--optimizing_barracuda option`**. Generates ONNX by replacing Barracuda unsupported layers with standard layers. For example, GatherND.
+- Bug fix for **`Select`**
+- Bug fix for **`Split`**
+- Added the ability to extrapolate **`Transpose`**, **`Reshape`**, and **`Cast`** immediately after **`Const`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
