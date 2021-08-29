@@ -1,18 +1,15 @@
 ```bash
 cd ~
-APPVER=v1.19.0
+APPVER=v1.19.1
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Add **`--optimizing_barracuda option`**. Generates ONNX by replacing Barracuda unsupported layers with standard layers. For example, GatherND.
-- Bug fix for **`Select`**
-- Bug fix for **`Split`**
-- Bug fix for **`Concat`**
-- Bug fix for **`GatherND`**
-- Added the ability to extrapolate **`Transpose`**, **`Reshape`**, and **`Cast`** immediately after **`Const`**.' \
+'- Add **`onnx2json`** and **`json2onnx`** to Docker Image
+- Added **`--edgetpu_compiler_timeout`** option
+- Added **`--edgetpu_num_segments`** option' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
