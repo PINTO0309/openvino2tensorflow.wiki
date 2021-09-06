@@ -7,7 +7,7 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added the ability to specify output layers.' \
+'- Added the ability to specify output layers. When you want to debug the output values of each operation, you can now censor the output of the model with the specified LayerID.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
