@@ -1,13 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.20.1
+APPVER=v1.20.2
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Fixed layer extrapolation process. **`Reshape`** and **`Transpose`** have been modified to give the highest priority to the extrapolated parameters when the parameters for transposition and shape change are extrapolated.' \
+'- **`Gather`** bug fixes
+- Support for **`ScatterNDUpdate`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
