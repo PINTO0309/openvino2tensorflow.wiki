@@ -1,13 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.20.10
+APPVER=v1.20.11
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support **`Interpolate`** for 4D and 5D. 4D:[N,H,W,C] 5D:[N,D,H,W,C]' \
+'- Support for extrapolation of operations using insert_before mode. **`interpolate`**, **`pad`**, **`ReduceMean`**, **`ReduceMax`**, **`ReduceMin`**, **`ReduceSum`**, **`ReduceProd`**, **`ReduceL2`**
+- If the axis has been changed by extrapolation, the extrapolated axis is given priority. **`Squeeze`**, **`Unsqueeze`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
