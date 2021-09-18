@@ -7,7 +7,7 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support **`Interpolate`** for 4D and 5D. 4D:[N,H,W,C] 5D: [N,D,H,W,C]' \
+'- Support **`Interpolate`** for 4D and 5D. 4D:[N,H,W,C] 5D:[N,D,H,W,C]' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
