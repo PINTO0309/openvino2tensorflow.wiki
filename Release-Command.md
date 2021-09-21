@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.20.14
+APPVER=v1.20.15
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- **`Pad`**, **`Gather`** bug fixes' \
+'- Added a pseudo-Acos implementation to **`Acos`**. To address the fact that TensorFlow Lite is not compatible with **`Acos`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
