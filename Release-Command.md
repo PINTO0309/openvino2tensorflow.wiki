@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.21.3
+APPVER=v1.21.4
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added a pseudo-**`Asin`** implementation to **`Asin`**. To address the fact that TensorFlow Lite is not compatible with **`Asin`**.' \
+'- Support for quantization of non-image input models' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
