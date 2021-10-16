@@ -1,13 +1,16 @@
 ```bash
 cd ~
-APPVER=v1.22.4
+APPVER=v1.23.0
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support for **`Multiply`** -> **`Square`**' \
+'- Support for changing the **`axis`** of attribute values
+    - **`Concat`**, **`SoftMax`**
+- Added display of **`axis`** and **`indices`** values in the debug log
+    - **`Squeeze`**, **`Unsqueeze`**, **`ReduceMean`**, **`ReduceMax`**, **`ReduceMin`**, **`ReduceSum`**, **`ReduceProd`**, **`ReduceL2`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
