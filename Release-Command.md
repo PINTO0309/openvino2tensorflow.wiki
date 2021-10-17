@@ -10,7 +10,7 @@ gh release create ${APPVER} \
 '- Support for ONNX optimization
   - extract_constant_to_initializer
   - eliminate_unused_initializer
-  - onnx-simplifier' \
+  - Automatic execution of onnx-simplifier' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
