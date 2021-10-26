@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.23.2
+APPVER=v1.23.3
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Bug fixes **`Subtract`**, **`Divide`**, **`FloorMod`**, **`Power`**, **`MatMul`**, **`Greater`**, **`GreaterEqual`**, **`Less`**, **`LessEqual`**, **`SquaredDifference`**' \
+'- Migrating Docker containers to GitHub Container Registry (GHCR)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
