@@ -7,7 +7,7 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Migrating Docker containers to GitHub Container Registry (GHCR)
+'- Migrating TensorRT8.0 to TensorRT8.2-EA
 `docker pull ghcr.io/pinto0309/openvino2tensorflow:latest`' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
