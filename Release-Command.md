@@ -7,7 +7,8 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Migrating TensorRT8.0 to TensorRT8.2-EA
+'- Migrating CUDA11.3 to CUDA11.4
+- Migrating TensorRT8.0 to TensorRT8.2-EA
 - PyTorch v1.10.0
 - torch2trt
 - onnx-tensorrt
