@@ -1,18 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.24.1
+APPVER=v1.24.2
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Migrating CUDA11.3 to CUDA11.4
-- Migrating TensorRT8.0 to TensorRT8.2-EA
-- PyTorch v1.10.0
-- torch2trt
-- onnx-tensorrt
-- pycuda' \
+'- Added EdgeTPU optimization process for **`Negative`** -> **`Multiply`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
