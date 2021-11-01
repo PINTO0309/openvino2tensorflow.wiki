@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.24.4
+APPVER=v1.24.5
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Dynamic Range Quantization bug fixes' \
+'- Dynamic Range Quantization bug fixes (`saved_model_to_tflite.py`)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
