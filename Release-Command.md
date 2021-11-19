@@ -7,7 +7,8 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Corresponding to the transformation of the final output layer of **`ndarray`**' \
+'- Corresponding to the transformation of the final output layer of **`ndarray`**
+  - Due to limitations in the TensorFlow specification, models with ndarray as the final layer cannot be transformed, so the final layer ndarray is now output as a *.npy file as a workaround. * is the sequential number of the file when it is output.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
