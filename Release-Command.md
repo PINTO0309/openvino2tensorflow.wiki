@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.25.5
+APPVER=v1.25.6
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support for casting arbitrary types to **`Boolean`** in the **`Convert`** layer
-- Support for **`CumSum`**' \
+'- **`CumSum`** bug fixes.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
