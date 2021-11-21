@@ -7,7 +7,7 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Add **`--disable_onnx_optimization option`**
+'- Add **`--disable_onnx_optimization`** option
   - Specify this option to avoid problems with the onnx-simplifier process.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
