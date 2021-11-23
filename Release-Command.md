@@ -1,14 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.25.7
+APPVER=v1.25.8
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Add **`--disable_onnx_optimization`** option
-  - Specify this option to avoid problems with the onnx-simplifier process.' \
+'- Support for **`PriorBox`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
