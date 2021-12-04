@@ -1,14 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.26.2
+APPVER=v1.26.3
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- **`MaxPool`** padding bug fixes #86
-- Added the ability to change the padding mode of **`MaxPool`**' \
+'- **`PReLU`** bug fixes
+- Added the ability to change the shared_axes of **`PReLU`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
