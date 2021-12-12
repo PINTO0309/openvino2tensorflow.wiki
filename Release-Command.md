@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.26.4
+APPVER=v1.26.5
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support for **`ReverseSequence`**' \
+'- Support for **`ExtractImagePatches`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
