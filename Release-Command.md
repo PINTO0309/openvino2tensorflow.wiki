@@ -1,6 +1,6 @@
 ```bash
 cd ~
-APPVER=v1.26.6
+APPVER=v1.26.7
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
