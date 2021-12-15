@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.26.7
+APPVER=v1.26.8
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added a process to execute **`shape_inference`** at the same time as generating ONNX.' \
+'- **`saved_model_to_tflite`** bug fixes.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
