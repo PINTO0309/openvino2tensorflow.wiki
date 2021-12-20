@@ -1,14 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.26.8
+APPVER=v1.26.9
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- **`saved_model_to_tflite`** bug fixes.
-- **`onnxmltools`**' \
+'- **`PReLU`** bug fixes.
+  - Fixed Squeeze to convert to **`LeakyReLU`** when alpha is **`[1, 1, 1]`**.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
