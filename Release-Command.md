@@ -7,7 +7,8 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Improved the log to show Constant values and shapes' \
+'- Improved the log to show Constant values and shapes
+  - https://github.com/PINTO0309/openvino2tensorflow/issues/89' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
