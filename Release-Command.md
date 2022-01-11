@@ -1,13 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.27.3
+APPVER=v1.27.4
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Improved the log to show Constant values and shapes
+'- Bug fix for PriorBox
   - https://github.com/PINTO0309/openvino2tensorflow/issues/89' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
