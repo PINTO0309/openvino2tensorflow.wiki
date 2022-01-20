@@ -7,7 +7,8 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Add **`onnxruntime-extensions`**' \
+'- Add **`onnxruntime-extensions`**
+  - [How to export from TensorFlow to ONNX by importing extra_opset, etc.](https://zenn.dev/pinto0309/scraps/a46835a40c91f5)' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
