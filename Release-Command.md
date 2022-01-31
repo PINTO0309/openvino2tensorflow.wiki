@@ -1,14 +1,15 @@
 ```bash
 cd ~
-APPVER=v1.28.3
+APPVER=v1.28.4
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Support for **`LogSoftmax`**
-- TensorRT 8.2.2 -> TensorRT 8.2.3' \
+'- Support for **`Einsum`**
+- Add **`change_equation`** option for **`Einsum`**
+  - https://github.com/PINTO0309/openvino2tensorflow#6-7-replace-weights-or-constant-values-in-const-op-and-add-transpose-or-reshape-or-cast-or-squeeze-or-unsqueeze-just-beforeafter-the-operation-specified-by-layer_id' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
