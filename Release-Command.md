@@ -7,7 +7,10 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`Power`** edgetpu optimization process' \
+'- Added **`Power`** EdgeTPU optimization process
+  - Optimizes the **`Power`** layer to EdgeTPU only when the **`--output_edgetpu`** flag is enabled.
+  - Replace three or more powers with **`Multiply`**.
+  - If the exponent part is negative or decimal, use **`Power`** without replacement.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
