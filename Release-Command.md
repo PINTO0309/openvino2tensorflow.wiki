@@ -1,16 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.28.7
+APPVER=v1.28.8
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`Power`** EdgeTPU optimization process
-  - Optimizes the **`Power`** layer to EdgeTPU only when the **`--output_edgetpu`** flag is enabled.
-  - Replace three or more powers with **`Multiply`**.
-  - If the exponent part is negative or decimal, use **`Power`** without replacement.' \
+'- Added **`resize_bilinear`** optimization process for CoreML.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
