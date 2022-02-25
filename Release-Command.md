@@ -1,13 +1,18 @@
 ```bash
 cd ~
-APPVER=v1.28.8
+APPVER=v1.29.0
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`resize_bilinear`** optimization process for CoreML.' \
+'- Added support for the following.
+  - gluoncv
+  - TVM
+  - LLVM
+  - NNPACK
+  - WSL2 OpenCL' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
