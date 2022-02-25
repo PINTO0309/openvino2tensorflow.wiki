@@ -8,6 +8,7 @@ gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
 '- Added support for the following.
+  - onnxruntime-gpu
   - gluoncv
   - TVM
   - LLVM
