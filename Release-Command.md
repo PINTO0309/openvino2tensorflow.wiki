@@ -10,7 +10,7 @@ gh release create ${APPVER} \
 '- Added EdgeTPU optimization process for **`ArgMax`**.
   - **`--replace_argmax`**
     - Replace **`ArgMax`** with a primitive operation. Optimizes **`ArgMax`** to EdgeTPU. If you have **`ArgMax`** at the end of your model, use the **`--replace_argmax_indices_to_float32`** option together.
-  - **`replace_argmax_indices_to_float32`**
+  - **`--replace_argmax_indices_to_float32`**
     - Enabling this option may allow full mapping to EdgeTPU when **`ArgMax`** is at the end of the model for tasks such as SemanticSegmentation. If you apply it to **`ArgMax`**, which is located in the middle of the model, the model transformation is more likely to fail.' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
