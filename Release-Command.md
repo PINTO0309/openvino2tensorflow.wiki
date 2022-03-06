@@ -1,17 +1,16 @@
 ```bash
 cd ~
-APPVER=v1.29.1
+APPVER=v1.29.2
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added EdgeTPU optimization process for **`ArgMax`**.
-  - **`--replace_argmax`**
-    - Replace **`ArgMax`** with a primitive operation. Optimizes **`ArgMax`** to EdgeTPU. If you have **`ArgMax`** at the end of your model, use the **`--replace_argmax_indices_to_float32`** option together.
-  - **`--replace_argmax_indices_to_float32`**
-    - Enabling this option may allow full mapping to EdgeTPU when **`ArgMax`** is at the end of the model for tasks such as SemanticSegmentation. If you apply it to **`ArgMax`**, which is located in the middle of the model, the model transformation is more likely to fail.' \
+'- Added **`ScatterUpdate`** support
+- Supports **`Add`** and **`Multiply`** extrapolation
+  See https://github.com/PINTO0309/openvino2tensorflow#6-7-replace-weights-or-constant-values-in-const-op-and-add-transpose-or-reshape-or-cast-or-squeeze-or-unsqueeze-or-add-or-multiply-just-beforeafter-the-operation-specified-by-layer_id
+- Bug fixes for **`StridedSlice`**' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
