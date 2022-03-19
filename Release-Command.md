@@ -1,16 +1,13 @@
 ```bash
 cd ~
-APPVER=v1.29.2
+APPVER=v1.29.3
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added **`ScatterUpdate`** support
-- Supports **`Add`** and **`Multiply`** extrapolation
-  See https://github.com/PINTO0309/openvino2tensorflow#6-7-replace-weights-or-constant-values-in-const-op-and-add-transpose-or-reshape-or-cast-or-squeeze-or-unsqueeze-or-add-or-multiply-just-beforeafter-the-operation-specified-by-layer_id
-- Bug fixes for **`StridedSlice`**' \
+'- Support for **`OpenVINOExecutionProvider`** for onnxruntime_gpu' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
