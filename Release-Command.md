@@ -1,15 +1,20 @@
 ```bash
 cd ~
-APPVER=v1.29.4
+APPVER=v1.29.5
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'- Added automatic NCHW conversion function for ONNX
-- Add **`--disable_onnx_nchw_conversion`** option
-  - Disables conversion to NCHW when generating ONNX and generates ONNX in NHWC format' \
+'1. sne4onnx
+2. snd4onnx
+3. snc4onnx
+4. scs4onnx
+5. sog4onnx
+6. sam4onnx
+7. soc4onnx
+8. scc4onnx' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
