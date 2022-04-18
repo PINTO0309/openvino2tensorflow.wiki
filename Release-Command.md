@@ -7,7 +7,8 @@ cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'1. sne4onnx
+'https://github.com/PINTO0309/simple-onnx-processing-tools
+1. sne4onnx
 2. snd4onnx
 3. snc4onnx
 4. scs4onnx
