@@ -1,21 +1,14 @@
 ```bash
 cd ~
-APPVER=v1.29.5
+APPVER=v1.29.6
 PACK=${PWD}/packages/openvino2tensorflow
 
 cd git/openvino2tensorflow
 gh release create ${APPVER} \
 --title "openvino2tensorflow ${APPVER}" \
 --notes \
-'https://github.com/PINTO0309/simple-onnx-processing-tools
-1. sne4onnx
-2. snd4onnx
-3. snc4onnx
-4. scs4onnx
-5. sog4onnx
-6. sam4onnx
-7. soc4onnx
-8. scc4onnx' \
+'- Applying NCHW<->NHWC transposition to **`Subtract`** 4D constant
+- OpenVINO 2022.1 Added logic to ignore the second output of MaxPool with opset=8' \
 ${PACK}/calibration_data_img_sample.npy \
 ${PACK}/flatc.tar.gz \
 ${PACK}/l_openvino_toolkit_p_2021.4.582.tgz \
